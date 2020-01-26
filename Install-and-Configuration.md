@@ -1,5 +1,5 @@
 install & configuration
-```
+```bash
 npm install
 (npm install pm2 -g) optional
 node wstunnel-httpserver.js
