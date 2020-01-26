@@ -1,10 +1,13 @@
 install & configuration
 ```bash
 npm install
-(npm install pm2 -g) optional
 node wstunnel-httpserver.js
 ```
-
+using pm2(optional)
+```
+npm install pm2 -g
+pm2 wstunnel-httpserver.js
+```
 Server requires no configuration except ⬇️
 ```javascript
  myroute = [ 
