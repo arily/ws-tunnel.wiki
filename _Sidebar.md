@@ -1,8 +1,8 @@
 <ul>
-  <li>Top level page
+  <li><a href='https://github.com/arily/ws-tunnel/wiki'>Install and configuration</a>
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li>Install</li>
+      <li>create your own wstunnel</li>
     </ul>
   </li>
 </ul>
