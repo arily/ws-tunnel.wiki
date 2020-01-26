@@ -2,7 +2,7 @@ install & configuration
 ```
 npm install
 (npm install pm2 -g) optional
-node wstunnel.js you rock.
+node wstunnel-httpserver.js
 ```
 
 Server requires no configuration except ⬇️
