@@ -6,7 +6,7 @@ run in a http server
 const http = require('http');
 const url = require('url');
 const s = new wsTunnelServer({
-	noServer: noServer,
+	noServer: true,
 	clientTracking: 0,
 },
 wspath || '/');
