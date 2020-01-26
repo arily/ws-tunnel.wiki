@@ -14,7 +14,8 @@ server.on('upgrade',function(request, socket, head) {
 	const pathname = url.parse(request.url).pathname;
 	pattern = 'http://dummy'.concat(wspath, '/*');
 	if (match(pattern, 'http://dummy' + pathname)) {
-		s.server.handleUpgrade(request, socket, head, function done(ws) {//do your stuff here
+		s.server.handleUpgrade(request, socket, head, function done(ws) {
+                        //do your stuff here
 			s.server.emit('connection', ws, request);
 		});
 	} else {
