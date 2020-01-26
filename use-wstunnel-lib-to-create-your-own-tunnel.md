@@ -1,8 +1,8 @@
-```
+`
 const wsTunnelServer = require('./requires/wsServer');
-```
+`
 run in a http server
-```
+`
 const http = require('http');
 const url = require('url');
 const s = new wsTunnelServer({
@@ -21,11 +21,11 @@ server.on('upgrade',function(request, socket, head) {
 		socket.destroy();
 	}
 });
-```
+`
 without http server
-```
+`
 const s = new wsTunnelServer({
         port:port,
         clientTracking: 0,
     },
-```
+`
