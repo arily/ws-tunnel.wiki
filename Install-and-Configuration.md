@@ -6,7 +6,7 @@ node wstunnel-httpserver.js
 ```
 
 Server requires no configuration except ⬇️
-```
+```javascript
  myroute = [ 
             {'dial' : 'myname', 
              'bound' : 'tcp://localhost:22' 
@@ -18,7 +18,7 @@ Server requires no configuration except ⬇️
 LocalTCPListener -- prototype proxy client
 forward tcp://localhost:5000 to tcp://remote:5004 via ws://localhost:5001
 
-```
+```javascript
 var patch = [
     {port:5000,dest:'tcp://remote:5004',remote:'ws://localhost:5001'},
 ];
